@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="logo">&#9889;</span>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#profile" class="nav-link">Our Profile</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#contact" class="nav-link">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==================== HOME SECTION ==================== -->
+  <section id="home" class="section hero-section">
+    <div class="container">
+      <h1>Hi <span id="userName">Harfi</span>, Welcome To Website</h1>
+      <p class="subtitle">Ini adalah website latihan pertama</p>
+      <div class="banner-placeholder">
+        <img src="https://placehold.co/1366x218?text=Company+Banner" alt="Banner" class="banner-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HEADQUARTER SECTION ==================== -->
+  <section id="headquarter" class="section headquarter-section">
+    <div class="container">
+      <h2>Our Headquarter</h2>
+      <div class="hq-grid">
+        <div class="hq-card">
+          <div class="hq-circle">
+            <img src="https://placehold.co/120x120?text=JKT" alt="Jakarta">
+          </div>
+          <p>Jakarta</p>
+        </div>
+        <div class="hq-card">
+          <div class="hq-circle">
+            <img src="https://placehold.co/120x120?text=BDG" alt="Bandung">
+          </div>
+          <p>Bandung</p>
+        </div>
+        <div class="hq-card">
+          <div class="hq-circle">
+            <img src="https://placehold.co/120x120?text=SBY" alt="Surabaya">
+          </div>
+          <p>Surabaya</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OUR PROFILE SECTION ==================== -->
+  <section id="profile" class="section profile-section">
+    <div class="container">
+      <h2>Our Profile</h2>
+
+      <!-- Profile Banner -->
+      <div class="profile-banner">
+        <img src="https://placehold.co/1200x300?text=Our+Company" alt="Company Banner" class="profile-banner-img">
+        <div class="profile-banner-overlay">
+          <h3>Building The Future, Together</h3>
+        </div>
+      </div>
+
+      <!-- About Company -->
+      <div class="profile-content">
+        <div class="profile-block">
+          <h3>About The Company</h3>
+          <p>
+            Founded in 2010, our company has grown into one of Indonesia's leading technology firms 
+            with headquarters in Jakarta and branch offices in Bandung and Surabaya. We specialize in 
+            delivering innovative digital solutions that empower businesses to transform and thrive in 
+            the modern digital landscape.
+          </p>
+          <p>
+            With a team of over 200 skilled professionals, we have successfully delivered more than 500 
+            projects across various industries including finance, healthcare, education, and e-commerce. 
+            Our commitment to excellence and client satisfaction has earned us numerous industry awards 
+            and a reputation for reliability and innovation.
+          </p>
+        </div>
+
+        <!-- Vision & Mission -->
+        <div class="vm-grid">
+          <div class="profile-block vm-card">
+            <h3>&#127919; Our Vision</h3>
+            <p>
+              To become the most trusted and innovative technology partner in Southeast Asia, 
+              driving digital transformation that creates lasting value for businesses and communities.
+            </p>
+          </div>
+          <div class="profile-block vm-card">
+            <h3>&#127919; Our Mission</h3>
+            <ul>
+              <li>Deliver high-quality, scalable digital solutions tailored to client needs.</li>
+              <li>Foster a culture of continuous learning and innovation within our team.</li>
+              <li>Build long-term partnerships based on trust, transparency, and mutual growth.</li>
+              <li>Contribute positively to the communities we serve through technology.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO SECTION ==================== -->
+  <section id="portfolio" class="section portfolio-section">
+    <div class="container">
+      <h2>Portfolio</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <img src="https://placehold.co/400x250?text=Project+1" alt="Project 1">
+          <h4>E-Commerce Platform</h4>
+          <p>A full-featured online marketplace serving 10,000+ users daily.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="https://placehold.co/400x250?text=Project+2" alt="Project 2">
+          <h4>Healthcare App</h4>
+          <p>Mobile application connecting patients with doctors in real-time.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="https://placehold.co/400x250?text=Project+3" alt="Project 3">
+          <h4>Financial Dashboard</h4>
+          <p>Real-time analytics dashboard for banking institutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MESSAGE US SECTION ==================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2>Message Us</h2>
+      <div class="contact-wrapper">
+        <!-- Form -->
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+            <span class="error-msg" id="namaError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="tanggalLahir">Tanggal Lahir</label>
+            <input type="date" id="tanggalLahir" name="tanggalLahir">
+            <span class="error-msg" id="tanggalLahirError"></span>
+          </div>
+          <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <div class="radio-group">
+              <label><input type="radio" name="jenisKelamin" value="Laki-Laki"> Laki-Laki</label>
+              <label><input type="radio" name="jenisKelamin" value="Perempuan"> Perempuan</label>
+            </div>
+            <span class="error-msg" id="jenisKelaminError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Masukkan nomor telepon">
+            <span class="error-msg" id="phoneError"></span>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda"></textarea>
+            <span class="error-msg" id="pesanError"></span>
+          </div>
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+
+        <!-- Output Panel -->
+        <div class="contact-output" id="contactOutput">
+          <p class="output-time" id="outputTime"></p>
+          <div id="outputContent">
+            <p class="output-placeholder">Submitted data will appear here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <p>Created By Harfi</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
